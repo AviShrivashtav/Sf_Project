@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testCase guid="2cf14acf-30dd-402c-9691-614be37dea1d">
+  <summary/>
+  <steps>
+    <apiCall apiId="com.provar.plugins.forcedotcom.core.testapis.ApexConnect" guid="cda0924c-0374-4b00-b982-8bf6beb907c8" name="ApexConnect" testItemId="1" title="Salesforce Connect: sf_connection (Test)">
+      <arguments>
+        <argument id="connectionName">
+          <value class="value" valueClass="string">sf_connection</value>
+        </argument>
+        <argument id="connectionId">
+          <value class="value" valueClass="id">5dff5184-8de5-43a7-8b1c-e877de5f8a61</value>
+        </argument>
+        <argument id="resultName">
+          <value class="value" valueClass="string">sf_connection</value>
+        </argument>
+        <argument id="resultScope">
+          <value class="value" valueClass="string">Test</value>
+        </argument>
+        <argument id="uiApplicationName">
+          <value class="value" valueClass="string">LightningSales</value>
+        </argument>
+        <argument id="quickUiLogin">
+          <value class="value" valueClass="boolean">true</value>
+        </argument>
+        <argument id="closeAllPrimaryTabs">
+          <value class="value" valueClass="boolean">true</value>
+        </argument>
+        <argument id="reuseConnectionName"/>
+        <argument id="alreadyOpenBehaviour">
+          <value class="value" valueClass="string">Fail</value>
+        </argument>
+        <argument id="privateBrowsingMode"/>
+        <argument id="enableObjectIdLogging">
+          <value class="value" valueClass="boolean">true</value>
+        </argument>
+        <argument id="autoCleanup"/>
+        <argument id="cleanupConnectionName"/>
+        <argument id="logFileLocation"/>
+        <argument id="username"/>
+        <argument id="password"/>
+        <argument id="securityToken"/>
+        <argument id="environment"/>
+        <argument id="lightningMode">
+          <value class="value" valueClass="string">default</value>
+        </argument>
+        <argument id="webBrowser"/>
+      </arguments>
+    </apiCall>
+    <caseCall guid="ccbb4460-cedc-4971-be0b-6a63bb13902a" testCaseId="126bdbb9-c6ac-4af1-a3d5-a76094f7cb40" testCasePath="tests/Callable_Test_Case.testcase" testItemId="2">
+      <arguments>
+        <argument id="reuseConnectionName">
+          <value class="value" valueClass="string">sf_connection</value>
+        </argument>
+        <argument id="Data"/>
+      </arguments>
+    </caseCall>
+  </steps>
+</testCase>
